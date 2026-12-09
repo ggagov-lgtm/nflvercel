@@ -31,7 +31,7 @@
         "total": 39.5,
         "home_ml": 181,
         "away_ml": -217,
-        "captured_at": "2026-12-09T11:01:00.937845+00:00"
+        "captured_at": "2026-12-09T11:11:43.713522+00:00"
       },
       "model": {
         "pred_home": 18.62368,
@@ -513,8 +513,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:35.946059+00:00",
-      "locked_at": "2026-12-09T11:10:35.946059+00:00"
+      "prediction_run_at": "2026-12-09T11:19:10.868349+00:00",
+      "locked_at": "2026-12-09T11:19:10.868349+00:00"
     },
     {
       "season": 2026,
@@ -545,7 +545,7 @@
         "total": 47.5,
         "home_ml": 126,
         "away_ml": -150,
-        "captured_at": "2026-12-09T11:01:01.108566+00:00"
+        "captured_at": "2026-12-09T11:11:43.810273+00:00"
       },
       "model": {
         "pred_home": 21.54596,
@@ -1027,8 +1027,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:38.029072+00:00",
-      "locked_at": "2026-12-09T11:10:38.029072+00:00"
+      "prediction_run_at": "2026-12-09T11:19:12.206562+00:00",
+      "locked_at": "2026-12-09T11:19:12.206562+00:00"
     },
     {
       "season": 2026,
@@ -1059,7 +1059,7 @@
         "total": 36.5,
         "home_ml": -206,
         "away_ml": 172,
-        "captured_at": "2026-12-09T11:01:01.304570+00:00"
+        "captured_at": "2026-12-09T11:11:43.875685+00:00"
       },
       "model": {
         "pred_home": 20.72598,
@@ -1541,8 +1541,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:39.886909+00:00",
-      "locked_at": "2026-12-09T11:10:39.886909+00:00"
+      "prediction_run_at": "2026-12-09T11:19:14.456531+00:00",
+      "locked_at": "2026-12-09T11:19:14.456531+00:00"
     },
     {
       "season": 2026,
@@ -1573,7 +1573,7 @@
         "total": 54.5,
         "home_ml": -424,
         "away_ml": 333,
-        "captured_at": "2026-12-09T11:01:01.495765+00:00"
+        "captured_at": "2026-12-09T11:11:43.967733+00:00"
       },
       "model": {
         "pred_home": 31.08778,
@@ -2055,8 +2055,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:42.035473+00:00",
-      "locked_at": "2026-12-09T11:10:42.035473+00:00"
+      "prediction_run_at": "2026-12-09T11:19:16.033436+00:00",
+      "locked_at": "2026-12-09T11:19:16.033436+00:00"
     },
     {
       "season": 2026,
@@ -2087,7 +2087,7 @@
         "total": 42.5,
         "home_ml": 980,
         "away_ml": -1820,
-        "captured_at": "2026-12-09T11:01:01.683083+00:00"
+        "captured_at": "2026-12-09T11:11:44.031916+00:00"
       },
       "model": {
         "pred_home": 13.96514,
@@ -2569,8 +2569,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:44.201527+00:00",
-      "locked_at": "2026-12-09T11:10:44.201527+00:00"
+      "prediction_run_at": "2026-12-09T11:19:17.521182+00:00",
+      "locked_at": "2026-12-09T11:19:17.521182+00:00"
     },
     {
       "season": 2026,
@@ -2601,7 +2601,7 @@
         "total": 42.5,
         "home_ml": 130,
         "away_ml": -153,
-        "captured_at": "2026-12-09T11:01:01.839059+00:00"
+        "captured_at": "2026-12-09T11:11:44.119620+00:00"
       },
       "model": {
         "pred_home": 20.39456,
@@ -2631,7 +2631,7 @@
         "total_football_weight": 0.05,
         "market_margin": -3.0,
         "market_total": 42.5,
-        "football_margin": -1.9010117129058308,
+        "football_margin": -1.901011712905831,
         "football_total": 44.043591573241606,
         "base_margin": -2.890101171290583,
         "base_total": 42.57717957866208,
@@ -3083,8 +3083,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:46.482806+00:00",
-      "locked_at": "2026-12-09T11:10:46.482806+00:00"
+      "prediction_run_at": "2026-12-09T11:19:18.915639+00:00",
+      "locked_at": "2026-12-09T11:19:18.915639+00:00"
     },
     {
       "season": 2026,
@@ -3115,7 +3115,7 @@
         "total": 41.5,
         "home_ml": -146,
         "away_ml": 123,
-        "captured_at": "2026-12-09T11:01:01.997172+00:00"
+        "captured_at": "2026-12-09T11:11:44.277543+00:00"
       },
       "model": {
         "pred_home": 22.5111,
@@ -3145,7 +3145,7 @@
         "total_football_weight": 0.05,
         "market_margin": 2.5,
         "market_total": 41.5,
-        "football_margin": 3.9471924642895204,
+        "football_margin": 3.947192464289521,
         "football_total": 41.1970482017982,
         "base_margin": 2.644719246428952,
         "base_total": 41.48485241008991,
@@ -3597,8 +3597,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:48.448794+00:00",
-      "locked_at": "2026-12-09T11:10:48.448794+00:00"
+      "prediction_run_at": "2026-12-09T11:19:20.226898+00:00",
+      "locked_at": "2026-12-09T11:19:20.226898+00:00"
     },
     {
       "season": 2026,
@@ -3629,7 +3629,7 @@
         "total": 44.5,
         "home_ml": 124,
         "away_ml": -146,
-        "captured_at": "2026-12-09T11:01:02.152716+00:00"
+        "captured_at": "2026-12-09T11:11:44.450787+00:00"
       },
       "model": {
         "pred_home": 20.45284,
@@ -4111,8 +4111,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:50.425035+00:00",
-      "locked_at": "2026-12-09T11:10:50.425035+00:00"
+      "prediction_run_at": "2026-12-09T11:19:21.650206+00:00",
+      "locked_at": "2026-12-09T11:19:21.650206+00:00"
     },
     {
       "season": 2026,
@@ -4143,7 +4143,7 @@
         "total": 45.5,
         "home_ml": -246,
         "away_ml": 203,
-        "captured_at": "2026-12-09T11:01:02.366929+00:00"
+        "captured_at": "2026-12-09T11:11:44.546094+00:00"
       },
       "model": {
         "pred_home": 26.49754,
@@ -4174,7 +4174,7 @@
         "market_margin": 5.5,
         "market_total": 45.5,
         "football_margin": 2.4596706302412175,
-        "football_total": 45.42179649424652,
+        "football_total": 45.42179649424653,
         "base_margin": 5.1959670630241215,
         "base_total": 45.49608982471233,
         "injury_margin_adjustment": 2.5,
@@ -4625,8 +4625,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:52.428858+00:00",
-      "locked_at": "2026-12-09T11:10:52.428858+00:00"
+      "prediction_run_at": "2026-12-09T11:19:23.003340+00:00",
+      "locked_at": "2026-12-09T11:19:23.003340+00:00"
     },
     {
       "season": 2026,
@@ -4657,7 +4657,7 @@
         "total": 43.5,
         "home_ml": -136,
         "away_ml": 115,
-        "captured_at": "2026-12-09T11:01:02.541786+00:00"
+        "captured_at": "2026-12-09T11:11:44.689415+00:00"
       },
       "model": {
         "pred_home": 23.01714,
@@ -4688,7 +4688,7 @@
         "market_margin": 2.5,
         "market_total": 43.5,
         "football_margin": 1.1742297828533128,
-        "football_total": 45.56458541828545,
+        "football_total": 45.56458541828546,
         "base_margin": 2.3674229782853313,
         "base_total": 43.60322927091427,
         "injury_margin_adjustment": -0.0875,
@@ -5083,8 +5083,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:54.442874+00:00",
-      "locked_at": "2026-12-09T11:10:54.442874+00:00"
+      "prediction_run_at": "2026-12-09T11:19:24.408636+00:00",
+      "locked_at": "2026-12-09T11:19:24.408636+00:00"
     },
     {
       "season": 2026,
@@ -5115,7 +5115,7 @@
         "total": 43.5,
         "home_ml": -161,
         "away_ml": 135,
-        "captured_at": "2026-12-09T11:01:02.697231+00:00"
+        "captured_at": "2026-12-09T11:11:44.750421+00:00"
       },
       "model": {
         "pred_home": 23.3197,
@@ -5145,7 +5145,7 @@
         "total_football_weight": 0.05,
         "market_margin": 3.0,
         "market_total": 43.5,
-        "football_margin": 2.700969925825806,
+        "football_margin": 2.7009699258258064,
         "football_total": 43.53243866852102,
         "base_margin": 2.9700969925825804,
         "base_total": 43.50162193342605,
@@ -5597,8 +5597,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:56.477716+00:00",
-      "locked_at": "2026-12-09T11:10:56.477716+00:00"
+      "prediction_run_at": "2026-12-09T11:19:25.795091+00:00",
+      "locked_at": "2026-12-09T11:19:25.795091+00:00"
     },
     {
       "season": 2026,
@@ -5629,7 +5629,7 @@
         "total": 46.5,
         "home_ml": -269,
         "away_ml": 221,
-        "captured_at": "2026-12-09T11:01:02.853416+00:00"
+        "captured_at": "2026-12-09T11:11:44.810378+00:00"
       },
       "model": {
         "pred_home": 25.87146,
@@ -6111,8 +6111,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:10:58.456109+00:00",
-      "locked_at": "2026-12-09T11:10:58.456109+00:00"
+      "prediction_run_at": "2026-12-09T11:19:27.283259+00:00",
+      "locked_at": "2026-12-09T11:19:27.283259+00:00"
     },
     {
       "season": 2026,
@@ -6143,7 +6143,7 @@
         "total": 40.5,
         "home_ml": -326,
         "away_ml": 264,
-        "captured_at": "2026-12-09T11:01:03.035735+00:00"
+        "captured_at": "2026-12-09T11:11:44.895221+00:00"
       },
       "model": {
         "pred_home": 23.93868,
@@ -6173,8 +6173,8 @@
         "total_football_weight": 0.05,
         "market_margin": 7.0,
         "market_total": 40.5,
-        "football_margin": 8.577538946238949,
-        "football_total": 44.3142385817886,
+        "football_margin": 8.577538946238947,
+        "football_total": 44.31423858178861,
         "base_margin": 7.1577538946238946,
         "base_total": 40.69071192908943,
         "injury_margin_adjustment": -0.19299999999999998,
@@ -6625,8 +6625,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:11:00.368705+00:00",
-      "locked_at": "2026-12-09T11:11:00.368705+00:00"
+      "prediction_run_at": "2026-12-09T11:19:28.620904+00:00",
+      "locked_at": "2026-12-09T11:19:28.620904+00:00"
     },
     {
       "season": 2026,
@@ -6657,7 +6657,7 @@
         "total": 49.5,
         "home_ml": 121,
         "away_ml": -143,
-        "captured_at": "2026-12-09T11:01:03.194875+00:00"
+        "captured_at": "2026-12-09T11:11:44.953869+00:00"
       },
       "model": {
         "pred_home": 22.99474,
@@ -7139,8 +7139,8 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:11:02.255280+00:00",
-      "locked_at": "2026-12-09T11:11:02.255280+00:00"
+      "prediction_run_at": "2026-12-09T11:19:30.133269+00:00",
+      "locked_at": "2026-12-09T11:19:30.133269+00:00"
     },
     {
       "season": 2026,
@@ -7171,7 +7171,7 @@
         "total": 39.5,
         "home_ml": -307,
         "away_ml": 250,
-        "captured_at": "2026-12-09T11:01:03.351132+00:00"
+        "captured_at": "2026-12-09T11:11:45.052908+00:00"
       },
       "model": {
         "pred_home": 22.46818,
@@ -7202,7 +7202,7 @@
         "market_margin": 6.5,
         "market_total": 39.5,
         "football_margin": 8.114820121490705,
-        "football_total": 45.5266973008473,
+        "football_total": 45.52669730084731,
         "base_margin": 6.6614820121490705,
         "base_total": 39.801334865042364,
         "injury_margin_adjustment": -0.126,
@@ -7653,9 +7653,9 @@
         "training_cutoff": "2026-W13"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-09T11:11:04.212617+00:00",
-      "locked_at": "2026-12-09T11:11:04.212617+00:00"
+      "prediction_run_at": "2026-12-09T11:19:31.521524+00:00",
+      "locked_at": "2026-12-09T11:19:31.521524+00:00"
     }
   ],
-  "updated_at": "2026-12-09T11:11:04.215654+00:00"
+  "updated_at": "2026-12-09T11:19:31.524298+00:00"
 }
