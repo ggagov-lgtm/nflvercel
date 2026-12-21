@@ -7738,46 +7738,46 @@
         "provider": "DraftKings",
         "spread": -10.5,
         "market_margin": 10.5,
-        "total": 37.5,
-        "home_ml": -597,
-        "away_ml": 445,
-        "captured_at": "2026-12-20T04:43:35.102493+00:00"
+        "total": 36.5,
+        "home_ml": -620,
+        "away_ml": 455,
+        "captured_at": "2026-12-21T05:14:09.105778+00:00"
       },
       "model": {
-        "pred_home": 23.08848,
-        "pred_away": 13.41506,
-        "model_margin": 9.67342,
-        "model_total": 36.50354,
-        "home_win_prob": 0.8089780019743587,
-        "away_win_prob": 0.1660219980256415,
-        "tie_prob": 0.025,
-        "home_cover_prob": 0.4683,
-        "away_cover_prob": 0.5317,
+        "pred_home": 22.52654,
+        "pred_away": 12.87942,
+        "model_margin": 9.64712,
+        "model_total": 35.40596,
+        "home_win_prob": 0.8114481074260994,
+        "away_win_prob": 0.1635118925739005,
+        "tie_prob": 0.02504,
+        "home_cover_prob": 0.46786,
+        "away_cover_prob": 0.53214,
         "spread_push_prob": 0.0,
-        "over_prob": 0.46416,
-        "under_prob": 0.53584,
+        "over_prob": 0.46024,
+        "under_prob": 0.53976,
         "total_push_prob": 0.0,
-        "market_fair_home_prob": 0.8235733360333108,
-        "market_fair_away_prob": 0.17642666396668902,
+        "market_fair_home_prob": 0.8269646719538573,
+        "market_fair_away_prob": 0.17303532804614274,
         "simulations": 50000,
-        "raw_home_win_prob": 0.82696,
-        "raw_away_win_prob": 0.14804,
+        "raw_home_win_prob": 0.82702,
+        "raw_away_win_prob": 0.14794,
         "moneyline_market_weight": 0.75,
-        "home_ml_expected_profit_10": -0.3051479501486114,
-        "away_ml_expected_profit_10": -0.701801107602539,
+        "home_ml_expected_profit_10": -0.32633165569690936,
+        "away_ml_expected_profit_10": -0.6746899621485207,
         "moneyline_value_side": null,
         "model_version": "v2.2.0",
         "football_weight": 0.1,
         "total_football_weight": 0.05,
         "market_margin": 10.5,
-        "market_total": 37.5,
+        "market_total": 36.5,
         "football_margin": 8.296267693417688,
-        "football_total": 44.61561862396863,
+        "football_total": 44.615618623968615,
         "base_margin": 10.27962676934177,
-        "base_total": 37.85578093119843,
+        "base_total": 36.90578093119843,
         "injury_margin_adjustment": 0.952,
         "context_margin_adjustment": -0.2158333333333333,
-        "weather_total_adjustment": -1.8,
+        "weather_total_adjustment": -2.1,
         "recent_form": {
           "home_recent": {
             "scored": 19.91803278688525,
@@ -7802,10 +7802,10 @@
           "graph_expected_home_margin": 5.2381641528785
         },
         "recent_margin_adjustment": -0.8161967213114752,
-        "recent_total_adjustment": 0.276983606557377,
+        "recent_total_adjustment": 0.396983606557377,
         "graph_margin_adjustment": -0.31571015082729,
         "expected_margin": 9.883886563869671,
-        "expected_total": 36.332764537755814,
+        "expected_total": 35.202764537755804,
         "qb": {
           "home_qb_id": "00-0033873",
           "home_qb_name": "P.Mahomes",
@@ -7918,6 +7918,20 @@
             },
             {
               "team": "NE",
+              "player_id": "4432710",
+              "player": "TreVeyon Henderson",
+              "position": "RB",
+              "status": "injured reserve",
+              "injury_type": "Illness",
+              "injury_location": "Other",
+              "return_date": "2026-12-27",
+              "reported_at": "2026-12-20T18:50Z",
+              "status_weight": 0.0,
+              "position_weight": 1.0,
+              "raw_impact": 0.0
+            },
+            {
+              "team": "NE",
               "player_id": "4921438",
               "player": "Caleb Lomu",
               "position": "OT",
@@ -7943,20 +7957,6 @@
               "status_weight": 0.35,
               "position_weight": 1.5,
               "raw_impact": 0.5249999999999999
-            },
-            {
-              "team": "NE",
-              "player_id": "4432710",
-              "player": "TreVeyon Henderson",
-              "position": "RB",
-              "status": "injured reserve",
-              "injury_type": "Illness",
-              "injury_location": "Other",
-              "return_date": "2026-12-21",
-              "reported_at": "2026-12-19T20:16Z",
-              "status_weight": 0.0,
-              "position_weight": 1.0,
-              "raw_impact": 0.0
             },
             {
               "team": "NE",
@@ -7991,12 +7991,12 @@
         "context": {
           "venue_indoor": 0.0,
           "venue_grass": 1.0,
-          "temperature": 52.0,
-          "wind_gust": 33.0,
+          "temperature": 54.0,
+          "wind_gust": 36.0,
           "precipitation_probability": 0.0,
           "weather_cold_severity": 0.0,
           "weather_heat_severity": 0.0,
-          "weather_wind_severity": 18.0,
+          "weather_wind_severity": 21.0,
           "weather_precip_severity": 0.0,
           "home_rest_days": 8.302083333333334,
           "away_rest_days": 11.0,
@@ -8137,6 +8137,20 @@
             },
             {
               "team": "NE",
+              "player_id": "4432710",
+              "player": "TreVeyon Henderson",
+              "position": "RB",
+              "status": "injured reserve",
+              "injury_type": "Illness",
+              "injury_location": "Other",
+              "return_date": "2026-12-27",
+              "reported_at": "2026-12-20T18:50Z",
+              "status_weight": 0.0,
+              "position_weight": 1.0,
+              "raw_impact": 0.0
+            },
+            {
+              "team": "NE",
               "player_id": "4921438",
               "player": "Caleb Lomu",
               "position": "OT",
@@ -8162,20 +8176,6 @@
               "status_weight": 0.35,
               "position_weight": 1.5,
               "raw_impact": 0.5249999999999999
-            },
-            {
-              "team": "NE",
-              "player_id": "4432710",
-              "player": "TreVeyon Henderson",
-              "position": "RB",
-              "status": "injured reserve",
-              "injury_type": "Illness",
-              "injury_location": "Other",
-              "return_date": "2026-12-21",
-              "reported_at": "2026-12-19T20:16Z",
-              "status_weight": 0.0,
-              "position_weight": 1.0,
-              "raw_impact": 0.0
             },
             {
               "team": "NE",
@@ -8208,8 +8208,8 @@
           ],
           "weather": {
             "indoor": false,
-            "temperature": 52.0,
-            "wind_gust": 33.0,
+            "temperature": 54.0,
+            "wind_gust": 36.0,
             "precipitation_probability": 0.0
           },
           "rest": {
@@ -8223,9 +8223,9 @@
         "training_cutoff": "2026-W14"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-20T04:54:17.884748+00:00",
-      "locked_at": "2026-12-20T04:54:17.884748+00:00"
+      "prediction_run_at": "2026-12-21T05:24:58.316310+00:00",
+      "locked_at": "2026-12-21T05:24:58.316310+00:00"
     }
   ],
-  "updated_at": "2026-12-20T04:54:17.887098+00:00"
+  "updated_at": "2026-12-21T05:24:58.316762+00:00"
 }
