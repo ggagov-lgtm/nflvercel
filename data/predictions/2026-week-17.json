@@ -25,13 +25,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -11.5,
         "market_margin": 11.5,
         "total": 51.5,
         "home_ml": -581,
         "away_ml": 435,
-        "captured_at": "2026-12-31T05:59:33.228341+00:00"
+        "captured_at": "2026-12-31T06:10:31.200767+00:00"
       },
       "model": {
         "pred_home": 30.56998,
@@ -513,8 +513,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:19.080540+00:00",
-      "locked_at": "2026-12-31T06:09:19.080540+00:00"
+      "prediction_run_at": "2026-12-31T06:20:39.633271+00:00",
+      "locked_at": "2026-12-31T06:20:39.633271+00:00"
     },
     {
       "season": 2026,
@@ -539,13 +539,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -6.5,
         "market_margin": 6.5,
         "total": 43.5,
         "home_ml": -310,
         "away_ml": 252,
-        "captured_at": "2026-12-31T05:59:33.241018+00:00"
+        "captured_at": "2026-12-31T06:10:31.281211+00:00"
       },
       "model": {
         "pred_home": 24.97746,
@@ -1027,8 +1027,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:21.099274+00:00",
-      "locked_at": "2026-12-31T06:09:21.099274+00:00"
+      "prediction_run_at": "2026-12-31T06:20:41.543370+00:00",
+      "locked_at": "2026-12-31T06:20:41.543370+00:00"
     },
     {
       "season": 2026,
@@ -1053,21 +1053,21 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 7.5,
         "market_margin": -7.5,
         "total": 43.5,
         "home_ml": 316,
-        "away_ml": -400,
-        "captured_at": "2026-12-31T05:59:33.251165+00:00"
+        "away_ml": -399,
+        "captured_at": "2026-12-31T06:10:31.319244+00:00"
       },
       "model": {
         "pred_home": 18.38314,
         "pred_away": 25.00758,
         "model_margin": -6.62444,
         "model_total": 43.39072,
-        "home_win_prob": 0.22558572088724582,
-        "away_win_prob": 0.7407742791127542,
+        "home_win_prob": 0.22565025893535418,
+        "away_win_prob": 0.7407097410646458,
         "tie_prob": 0.03364,
         "home_cover_prob": 0.53602,
         "away_cover_prob": 0.46398,
@@ -1075,14 +1075,14 @@
         "over_prob": 0.49616,
         "under_prob": 0.50384,
         "total_push_prob": 0.0,
-        "market_fair_home_prob": 0.2310536044362292,
-        "market_fair_away_prob": 0.7689463955637708,
+        "market_fair_home_prob": 0.23114265068277406,
+        "market_fair_away_prob": 0.7688573493172259,
         "simulations": 50000,
         "raw_home_win_prob": 0.2325,
         "raw_away_win_prob": 0.73386,
         "moneyline_market_weight": 0.75,
-        "home_ml_expected_profit_10": -0.27923401109057355,
-        "away_ml_expected_profit_10": -0.4039215110905727,
+        "home_ml_expected_profit_10": -0.27654922828926587,
+        "away_ml_expected_profit_10": -0.40008719821407857,
         "moneyline_value_side": null,
         "model_version": "v2.2.0",
         "football_weight": 0.1,
@@ -1541,8 +1541,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:22.830081+00:00",
-      "locked_at": "2026-12-31T06:09:22.830081+00:00"
+      "prediction_run_at": "2026-12-31T06:20:43.307291+00:00",
+      "locked_at": "2026-12-31T06:20:43.307291+00:00"
     },
     {
       "season": 2026,
@@ -1567,13 +1567,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 2.5,
         "market_margin": -2.5,
         "total": 45.5,
         "home_ml": 120,
         "away_ml": -142,
-        "captured_at": "2026-12-31T05:59:33.264020+00:00"
+        "captured_at": "2026-12-31T06:10:31.403243+00:00"
       },
       "model": {
         "pred_home": 21.2596,
@@ -1603,7 +1603,7 @@
         "total_football_weight": 0.05,
         "market_margin": -2.5,
         "market_total": 45.5,
-        "football_margin": 0.08628777322895,
+        "football_margin": 0.08628777322894984,
         "football_total": 43.336161253561286,
         "base_margin": -2.241371222677105,
         "base_total": 45.39180806267807,
@@ -2055,8 +2055,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:24.530981+00:00",
-      "locked_at": "2026-12-31T06:09:24.530981+00:00"
+      "prediction_run_at": "2026-12-31T06:20:44.974683+00:00",
+      "locked_at": "2026-12-31T06:20:44.974683+00:00"
     },
     {
       "season": 2026,
@@ -2081,13 +2081,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -6.0,
         "market_margin": 6.0,
         "total": 40.5,
         "home_ml": -273,
         "away_ml": 224,
-        "captured_at": "2026-12-31T05:59:33.274191+00:00"
+        "captured_at": "2026-12-31T06:10:31.463212+00:00"
       },
       "model": {
         "pred_home": 22.86434,
@@ -2117,7 +2117,7 @@
         "total_football_weight": 0.05,
         "market_margin": 6.0,
         "market_total": 40.5,
-        "football_margin": 3.267430308580308,
+        "football_margin": 3.2674303085803076,
         "football_total": 39.31178114031938,
         "base_margin": 5.726743030858031,
         "base_total": 40.44058905701597,
@@ -2569,8 +2569,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:26.374607+00:00",
-      "locked_at": "2026-12-31T06:09:26.374607+00:00"
+      "prediction_run_at": "2026-12-31T06:20:46.658387+00:00",
+      "locked_at": "2026-12-31T06:20:46.658387+00:00"
     },
     {
       "season": 2026,
@@ -2595,13 +2595,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -3.0,
         "market_margin": 3.0,
         "total": 53.5,
         "home_ml": -158,
         "away_ml": 134,
-        "captured_at": "2026-12-31T05:59:33.283685+00:00"
+        "captured_at": "2026-12-31T06:10:31.531583+00:00"
       },
       "model": {
         "pred_home": 27.7137,
@@ -3083,8 +3083,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:28.417966+00:00",
-      "locked_at": "2026-12-31T06:09:28.417966+00:00"
+      "prediction_run_at": "2026-12-31T06:20:48.289049+00:00",
+      "locked_at": "2026-12-31T06:20:48.289049+00:00"
     },
     {
       "season": 2026,
@@ -3109,13 +3109,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 2.5,
         "market_margin": -2.5,
         "total": 38.5,
         "home_ml": 114,
         "away_ml": -135,
-        "captured_at": "2026-12-31T05:59:33.292155+00:00"
+        "captured_at": "2026-12-31T06:10:31.635229+00:00"
       },
       "model": {
         "pred_home": 19.11202,
@@ -3145,7 +3145,7 @@
         "total_football_weight": 0.05,
         "market_margin": -2.5,
         "market_total": 38.5,
-        "football_margin": 0.5010698838198833,
+        "football_margin": 0.5010698838198834,
         "football_total": 40.469379130129084,
         "base_margin": -2.1998930116180118,
         "base_total": 38.59846895650645,
@@ -3597,8 +3597,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:30.185681+00:00",
-      "locked_at": "2026-12-31T06:09:30.185681+00:00"
+      "prediction_run_at": "2026-12-31T06:20:49.978810+00:00",
+      "locked_at": "2026-12-31T06:20:49.978810+00:00"
     },
     {
       "season": 2026,
@@ -3623,13 +3623,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 15.5,
         "market_margin": -15.5,
         "total": 43.5,
         "home_ml": 910,
         "away_ml": -1600,
-        "captured_at": "2026-12-31T05:59:33.302260+00:00"
+        "captured_at": "2026-12-31T06:10:31.683843+00:00"
       },
       "model": {
         "pred_home": 15.11948,
@@ -4111,8 +4111,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:31.743905+00:00",
-      "locked_at": "2026-12-31T06:09:31.743905+00:00"
+      "prediction_run_at": "2026-12-31T06:20:51.639748+00:00",
+      "locked_at": "2026-12-31T06:20:51.639748+00:00"
     },
     {
       "season": 2026,
@@ -4137,13 +4137,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 4.5,
         "market_margin": -4.5,
         "total": 38.5,
         "home_ml": 165,
         "away_ml": -197,
-        "captured_at": "2026-12-31T05:59:33.310865+00:00"
+        "captured_at": "2026-12-31T06:10:31.761824+00:00"
       },
       "model": {
         "pred_home": 17.8805,
@@ -4174,7 +4174,7 @@
         "market_margin": -4.5,
         "market_total": 38.5,
         "football_margin": -1.5638132756132777,
-        "football_total": 43.098794418544436,
+        "football_total": 43.09879441854443,
         "base_margin": -4.206381327561328,
         "base_total": 38.72993972092722,
         "injury_margin_adjustment": -0.9319999999999999,
@@ -4625,8 +4625,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:33.762197+00:00",
-      "locked_at": "2026-12-31T06:09:33.762197+00:00"
+      "prediction_run_at": "2026-12-31T06:20:53.345556+00:00",
+      "locked_at": "2026-12-31T06:20:53.345556+00:00"
     },
     {
       "season": 2026,
@@ -4651,13 +4651,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 3.5,
         "market_margin": -3.5,
         "total": 40.5,
         "home_ml": 163,
         "away_ml": -194,
-        "captured_at": "2026-12-31T05:59:33.321410+00:00"
+        "captured_at": "2026-12-31T06:10:31.801049+00:00"
       },
       "model": {
         "pred_home": 19.06544,
@@ -5139,8 +5139,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:35.346461+00:00",
-      "locked_at": "2026-12-31T06:09:35.346461+00:00"
+      "prediction_run_at": "2026-12-31T06:20:55.018478+00:00",
+      "locked_at": "2026-12-31T06:20:55.018478+00:00"
     },
     {
       "season": 2026,
@@ -5165,13 +5165,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 3.5,
         "market_margin": -3.5,
         "total": 45.5,
         "home_ml": 154,
         "away_ml": -183,
-        "captured_at": "2026-12-31T05:59:33.330496+00:00"
+        "captured_at": "2026-12-31T06:10:31.903532+00:00"
       },
       "model": {
         "pred_home": 21.94962,
@@ -5653,8 +5653,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:37.053880+00:00",
-      "locked_at": "2026-12-31T06:09:37.053880+00:00"
+      "prediction_run_at": "2026-12-31T06:20:56.963770+00:00",
+      "locked_at": "2026-12-31T06:20:56.963770+00:00"
     },
     {
       "season": 2026,
@@ -5679,13 +5679,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 6.0,
         "market_margin": -6.0,
         "total": 46.5,
         "home_ml": 220,
         "away_ml": -268,
-        "captured_at": "2026-12-31T05:59:33.341316+00:00"
+        "captured_at": "2026-12-31T06:10:31.947761+00:00"
       },
       "model": {
         "pred_home": 20.09592,
@@ -5715,8 +5715,8 @@
         "total_football_weight": 0.05,
         "market_margin": -6.0,
         "market_total": 46.5,
-        "football_margin": 0.8979721537721527,
-        "football_total": 45.133106606356584,
+        "football_margin": 0.8979721537721531,
+        "football_total": 45.1331066063566,
         "base_margin": -5.310202784622785,
         "base_total": 46.43165533031783,
         "injury_margin_adjustment": -0.8364999999999999,
@@ -6167,8 +6167,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:38.886163+00:00",
-      "locked_at": "2026-12-31T06:09:38.886163+00:00"
+      "prediction_run_at": "2026-12-31T06:20:59.438345+00:00",
+      "locked_at": "2026-12-31T06:20:59.438345+00:00"
     },
     {
       "season": 2026,
@@ -6193,13 +6193,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -5.5,
         "market_margin": 5.5,
         "total": 50.5,
         "home_ml": -234,
         "away_ml": 194,
-        "captured_at": "2026-12-31T05:59:33.350628+00:00"
+        "captured_at": "2026-12-31T06:10:32.006097+00:00"
       },
       "model": {
         "pred_home": 27.29064,
@@ -6230,7 +6230,7 @@
         "market_margin": 5.5,
         "market_total": 50.5,
         "football_margin": 0.38648087098087075,
-        "football_total": 48.73616820401823,
+        "football_total": 48.73616820401821,
         "base_margin": 4.988648087098087,
         "base_total": 50.41180841020091,
         "injury_margin_adjustment": -0.03150000000000001,
@@ -6681,8 +6681,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:40.603288+00:00",
-      "locked_at": "2026-12-31T06:09:40.603288+00:00"
+      "prediction_run_at": "2026-12-31T06:21:01.548192+00:00",
+      "locked_at": "2026-12-31T06:21:01.548192+00:00"
     },
     {
       "season": 2026,
@@ -6707,13 +6707,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -16.5,
         "market_margin": 16.5,
         "total": 41.5,
         "home_ml": -1780,
         "away_ml": 970,
-        "captured_at": "2026-12-31T05:59:33.359742+00:00"
+        "captured_at": "2026-12-31T06:10:32.062871+00:00"
       },
       "model": {
         "pred_home": 28.1267,
@@ -6743,7 +6743,7 @@
         "total_football_weight": 0.05,
         "market_margin": 16.5,
         "market_total": 41.5,
-        "football_margin": 14.061992416842429,
+        "football_margin": 14.06199241684243,
         "football_total": 46.131060280460304,
         "base_margin": 16.256199241684243,
         "base_total": 41.731553014023014,
@@ -7195,8 +7195,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:42.270815+00:00",
-      "locked_at": "2026-12-31T06:09:42.270815+00:00"
+      "prediction_run_at": "2026-12-31T06:21:03.679123+00:00",
+      "locked_at": "2026-12-31T06:21:03.679123+00:00"
     },
     {
       "season": 2026,
@@ -7221,13 +7221,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": 2.5,
         "market_margin": -2.5,
         "total": 38.5,
         "home_ml": 123,
         "away_ml": -145,
-        "captured_at": "2026-12-31T05:59:33.370541+00:00"
+        "captured_at": "2026-12-31T06:10:32.110840+00:00"
       },
       "model": {
         "pred_home": 17.55914,
@@ -7709,8 +7709,8 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:44.050016+00:00",
-      "locked_at": "2026-12-31T06:09:44.050016+00:00"
+      "prediction_run_at": "2026-12-31T06:21:05.721819+00:00",
+      "locked_at": "2026-12-31T06:21:05.721819+00:00"
     },
     {
       "season": 2026,
@@ -7735,13 +7735,13 @@
         }
       },
       "market": {
-        "provider": "Draft Kings",
+        "provider": "DraftKings",
         "spread": -3.5,
         "market_margin": 3.5,
         "total": 41.5,
         "home_ml": -173,
         "away_ml": 146,
-        "captured_at": "2026-12-31T05:59:33.379821+00:00"
+        "captured_at": "2026-12-31T06:10:32.165067+00:00"
       },
       "model": {
         "pred_home": 22.14624,
@@ -8223,9 +8223,9 @@
         "training_cutoff": "2026-W16"
       },
       "model_version": "v2.2.0",
-      "prediction_run_at": "2026-12-31T06:09:45.647876+00:00",
-      "locked_at": "2026-12-31T06:09:45.647876+00:00"
+      "prediction_run_at": "2026-12-31T06:21:07.700269+00:00",
+      "locked_at": "2026-12-31T06:21:07.700269+00:00"
     }
   ],
-  "updated_at": "2026-12-31T06:09:45.650045+00:00"
+  "updated_at": "2026-12-31T06:21:07.702962+00:00"
 }
